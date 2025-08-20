@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aha Ruchullu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <h1 id="restaurant-name">Aha Ruchullu</h1>
+    </header>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#address">Address</a></li>
+            <li><a href="#menu">Menu</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <div class="intro">
+            <p>Welcome to Aha Ruchullu! Delicious food just a click away!</p>
+        </div>
+    </section>
+
+    <section id="menu">
+        <h2>Our Dishes</h2>
+        <div class="menu-container">
+            <div class="menu-item" id="biriyani" onclick="orderFood('Biriyani')">
+                <img src="images/1.jpg" alt="Biriyani">
+                <h3>Biriyani</h3>
+                <p>₹99</p>
+            </div>
+            <div class="menu-item" id="starter" onclick="orderFood('Starter')">
+                <img src="images/2.jpg" alt="Starter">
+                <h3>Starter</h3>
+                <p>₹99</p>
+            </div>
+            <div class="menu-item" id="rice" onclick="orderFood('Rice')">
+                <img src="images/3.jpg" alt="Rice">
+                <h3>Rice</h3>
+                <p>₹99</p>
+            </div>
+            <div class="menu-item" id="fastfood" onclick="orderFood('Fast Food')">
+                <img src="images/4.jpg" alt="Fast Food">
+                <h3>Fast Food</h3>
+                <p>₹99</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Call us at: 9014721148</p>
+    </section>
+
+    <section id="address">
+        <h2>Our Address</h2>
+        <p>Visit us at: [Your Restaurant Address]</p>
+    </section>
+</body>
+</html>
